@@ -1,0 +1,553 @@
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 250px;
+  background: #111827;
+  color: white;
+  padding: 28px 18px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #60a5fa;
+  margin-bottom: 45px;
+  padding-left: 10px;
+}
+
+.logo h2 {
+  color: white;
+  font-size: 22px;
+}
+
+.menu-title {
+  color: #8490a3;
+  font-size: 11px;
+  font-weight: 700;
+  margin: 0 10px 16px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebar a {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 13px 12px;
+  color: #aeb9ca;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.sidebar a.active,
+.sidebar a:hover {
+  background: #263c5b;
+  color: white;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+}
+
+.sidebar-bottom p {
+  color: #788499;
+  font-size: 11px;
+  padding: 20px 10px 0;
+}
+
+.main {
+  flex: 1;
+  padding: 30px;
+  min-width: 0;
+}
+
+.topbar,
+.profile,
+.welcome,
+.panel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.topbar h2 {
+  font-size: 23px;
+}
+
+.topbar p,
+.welcome p {
+  color: #788499;
+  font-size: 13px;
+  margin-top: 7px;
+}
+
+.profile {
+  gap: 15px;
+  font-size: 13px;
+}
+
+.avatar {
+  background: #2563eb;
+  color: white;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+
+.welcome {
+  margin: 35px 0 25px;
+  background: linear-gradient(110deg, #172c49, #2563eb);
+  color: white;
+  border-radius: 13px;
+  padding: 30px;
+}
+
+.welcome h1 {
+  font-size: 26px;
+}
+
+.welcome p {
+  color: #d8e5ff;
+}
+
+.primary-btn {
+  border: none;
+  background: #2563eb;
+  color: white;
+  padding: 12px 17px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.welcome .primary-btn {
+  background: white;
+  color: #1d4ed8;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.stat-card,
+.panel {
+  background: white;
+  border: 1px solid #e8edf4;
+  border-radius: 12px;
+  padding: 21px;
+}
+
+.stat-card p {
+  color: #778397;
+  font-size: 13px;
+  margin-top: 14px;
+}
+
+.stat-card h2 {
+  font-size: 25px;
+  margin: 8px 0;
+}
+
+.stat-card small {
+  color: #98a2b3;
+}
+
+.stat-icon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+}
+
+.blue { background: #e8f0ff; color: #2563eb; }
+.orange { background: #fff1df; color: #ea8a19; }
+.green { background: #e3f8ed; color: #16a34a; }
+.purple { background: #f1eaff; color: #8b5cf6; }
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 20px;
+}
+
+.panel-heading h3 {
+  font-size: 16px;
+}
+
+.text-btn {
+  background: none;
+  border: none;
+  color: #2563eb;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 40px 12px;
+  color: #8b97a8;
+}
+
+.empty-state h3 {
+  color: #273449;
+  font-size: 16px;
+  margin: 13px 0 8px;
+}
+
+.empty-state p {
+  font-size: 12px;
+  margin-bottom: 18px;
+}
+
+.activity-panel {
+  margin-top: 22px;
+}
+
+.activity-empty {
+  padding: 28px 0;
+  color: #8b97a8;
+  font-size: 13px;
+}
+
+@media (max-width: 1000px) {
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .sidebar {
+    width: 75px;
+    padding: 20px 8px;
+  }
+
+  .logo h2,
+  .menu-title,
+  .sidebar a:not(.active),
+  .sidebar-bottom p {
+    display: none;
+  }
+
+  .sidebar a {
+    justify-content: center;
+    font-size: 0;
+  }
+
+  .main {
+    padding: 15px;
+  }
+
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .welcome {
+    align-items: flex-start;
+    gap: 20px;
+    flex-direction: column;
+  }
+
+  .welcome h1 {
+    font-size: 21px;
+  }
+
+  .profile span {
+    display: none;
+  }
+}
+
+
+.form-page {
+  max-width: 750px;
+  margin: 30px auto;
+}
+
+.back-btn {
+  border: none;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  color: #2563eb;
+  font-size: 14px;
+}
+
+.form-card {
+  background: white;
+  padding: 35px;
+  border-radius: 14px;
+  border: 1px solid #e8edf4;
+}
+
+.form-title {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #2563eb;
+}
+
+.form-title h2 {
+  color: #172033;
+  margin: 10px 0;
+}
+
+.form-title p {
+  color: #788499;
+  font-size: 13px;
+}
+
+.form-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-card label {
+  margin: 12px 0 7px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.form-card input,
+.form-card select {
+  padding: 12px;
+  border: 1px solid #dce2ec;
+  border-radius: 7px;
+  font-size: 14px;
+  background: white;
+}
+
+.form-card input:focus,
+.form-card select:focus {
+  outline: 2px solid #bfdbfe;
+  border-color: #2563eb;
+}
+
+.submit-btn {
+  justify-content: center;
+  margin-top: 22px;
+}
+
+.error-message {
+  color: #dc2626;
+  margin-top: 12px;
+  font-size: 13px;
+}
+
+
+.vehicle-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.vehicle-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 16px;
+  background: #f5f7fb;
+  border-radius: 10px;
+  color: #2563eb;
+}
+
+.vehicle-item h3 {
+  color: #172033;
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.vehicle-item p {
+  color: #788499;
+  font-size: 12px;
+}
+
+.form-page .back-btn {
+  cursor: pointer;
+  text-decoration: none;
+}
+.delete-btn {
+  margin-left: auto;
+  border: none;
+  background: #fff0f0;
+  color: #dc2626;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+  color: white;
+}
+.edit-btn {
+  margin-left: 8px;
+  background: #eef4ff;
+  color: #2563eb;
+  padding: 10px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.edit-btn:hover {
+  background: #2563eb;
+  color: white;
+}
+
+.notification-bell {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: inherit;
+  text-decoration: none;
+}
+
+.notification-count {
+  position: absolute;
+  top: -8px;
+  right: -9px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  border-radius: 50px;
+  background: #ef4444;
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.reminder-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 18px 0;
+}
+
+.reminder-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+}
+
+.reminder-item h4 {
+  margin: 0 0 5px;
+  font-size: 14px;
+}
+
+.reminder-item p {
+  margin: 0 0 5px;
+  font-size: 12px;
+  color: #777;
+}
+
+.reminder-item small {
+  font-size: 12px;
+  color: #666;
+}
+
+.reminder-status {
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.reminder-status.overdue {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.reminder-status.upcoming {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.recent-activity-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.recent-activity-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+}
+
+.activity-icon {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eff6ff;
+  color: #2563eb;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.activity-details {
+  flex: 1;
+}
+
+.activity-details h4 {
+  margin: 0 0 5px;
+  font-size: 14px;
+}
+
+.activity-details p {
+  margin: 0 0 4px;
+  font-size: 12px;
+  color: #777;
+}
+
+.activity-details small {
+  font-size: 11px;
+  color: #888;
+}
+
+.activity-amount {
+  font-weight: 600;
+  font-size: 14px;
+  white-space: nowrap;
+}
